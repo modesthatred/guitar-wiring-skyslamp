@@ -1,0 +1,21 @@
+# dependencies
+node_modules/
+.pnp/
+.pnp.*
+
+# builds
+.next/
+out/
+dist/
+standalone/.tmp/
+
+# misc
+*.log
+npm-debug.log*
+tsconfig.tsbuildinfo
+next-env.d.ts
+.DS_Store
+Thumbs.db
+.env
+.env.local
+.env*.local
